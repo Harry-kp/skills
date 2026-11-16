@@ -1,0 +1,39 @@
+{
+  "entry": "home",
+  "screens": {
+    "home": {"title": "Home", "controls": [
+      {"label": "Projects", "to": "projects", "via": "sidebar"},
+      {"label": "Inbox", "to": "inbox", "via": "sidebar"},
+      {"label": "Settings", "to": "settings", "via": "avatar-menu"},
+      {"label": "Command palette", "to": "palette", "via": "shortcut", "visible": false}
+    ]},
+    "projects": {"title": "Projects", "controls": [
+      {"label": "Open project", "to": "project", "via": "row"},
+      {"label": "New project", "action": "create_project", "via": "button"},
+      {"label": "New project (row menu)", "action": "create_project", "via": "overflow"}
+    ]},
+    "project": {"title": "Project detail", "controls": [
+      {"label": "Tasks tab", "to": "project_tasks", "via": "tab"},
+      {"label": "Settings tab", "to": "project_settings", "via": "tab"},
+      {"label": "Archive", "action": "archive_project", "via": "overflow"}
+    ]},
+    "project_tasks": {"title": "Tasks", "controls": [
+      {"label": "Add task", "action": "create_task", "via": "button"},
+      {"label": "Mark done", "action": "complete_task", "via": "hover"}
+    ]},
+    "project_settings": {"title": "Project settings", "controls": [
+      {"label": "Notifications", "to": "project_notifications", "via": "tab"}
+    ]},
+    "project_notifications": {"title": "Notifications", "controls": [
+      {"label": "Mute project", "action": "mute_project", "via": "toggle"}
+    ]},
+    "inbox": {"title": "Inbox", "controls": []},
+    "settings": {"title": "Settings", "controls": [
+      {"label": "Export all data", "action": "export_all", "via": "button"},
+      {"label": "Theme", "action": "set_theme", "via": "select"}
+    ]},
+    "palette": {"title": "Command palette", "controls": [
+      {"label": "Mute project", "action": "mute_project", "via": "command"}
+    ]}
+  }
+}
